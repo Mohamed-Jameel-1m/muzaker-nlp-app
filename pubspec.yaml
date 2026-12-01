@@ -1,0 +1,74 @@
+name: muzaker
+description: "Muzaker (مُذاكِر) — Bilingual Arabic & English Smart Study & On-Device NLP Companion built with Flutter and Pure Dart."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  file_picker: ^10.1.2
+  syncfusion_flutter_pdf: ">=29.1.33"
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  flutter_tts: ^4.2.0
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.14.0
+  mobile_scanner: ^6.0.2
+  http: ^1.2.2
+  share_plus: ^10.1.2
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "assets/icon/app_icon.png"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#02257A"
+    theme_color: "#F5A623"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+  # To bundle custom Cairo / JetBrainsMono font files locally, place them in fonts/
+  # and uncomment the section below:
+  #
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: fonts/Cairo-Regular.ttf
+  #         weight: 400
+  #       - asset: fonts/Cairo-Medium.ttf
+  #         weight: 500
+  #       - asset: fonts/Cairo-SemiBold.ttf
+  #         weight: 600
+  #       - asset: fonts/Cairo-Bold.ttf
+  #         weight: 700
+  #   - family: JetBrainsMono
+  #     fonts:
+  #       - asset: fonts/JetBrainsMono-Medium.ttf
+  #         weight: 500
